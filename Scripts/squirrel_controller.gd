@@ -1,7 +1,7 @@
 extends CharacterBody2D
 
 const SPEED: float = 300.0
-const JUMP_VELOCITY : float = -190.0
+const JUMP_VELOCITY : float = -80.0
 const ROTATION_BOOST : float = 6
 const ROTATION_FRICTION : float = 0.06
 
