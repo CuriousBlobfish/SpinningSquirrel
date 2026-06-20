@@ -4,6 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://c57nrcoxdhq40" path="res://Scenes/Squirrel.tscn" id="1_a02cp"]
 [ext_resource type="Script" uid="uid://b5jv5logixm01" path="res://Scripts/camera_controller.gd" id="1_go701"]
 [ext_resource type="Script" uid="uid://bmv6p2b4rr8ig" path="res://Scripts/mouse_spin_input.gd" id="3_5a7ea"]
+[ext_resource type="Texture2D" uid="uid://bkbcby4xhpo8i" path="res://Assets/Textures/Mouse spin .png" id="5_fo5ed"]
 
 [sub_resource type="Gradient" id="Gradient_8j60k"]
 colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 1)
@@ -309,7 +310,7 @@ texture = ExtResource("1_8j60k")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1224822444]
 position = Vector2(-4, -25)
-zoom = Vector2(3, 3)
+zoom = Vector2(9, 9)
 script = ExtResource("1_go701")
 
 [node name="Polygon2D" type="Polygon2D" parent="Camera2D" unique_id=1827766836]
@@ -359,3 +360,8 @@ texture = SubResource("GradientTexture2D_o06y3")
 [node name="MouseSpinInput" type="Node" parent="." unique_id=453191919]
 script = ExtResource("3_5a7ea")
 metadata/_custom_type_script = "uid://bmv6p2b4rr8ig"
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1821303388]
+position = Vector2(-96, -58.000004)
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("5_fo5ed")
