@@ -1,32 +1,42 @@
 [gd_scene format=3 uid="uid://dxjm674omostf"]
 
 [ext_resource type="PackedScene" uid="uid://c57nrcoxdhq40" path="res://Scenes/Squirrel.tscn" id="1_a02cp"]
+[ext_resource type="Script" uid="uid://b5jv5logixm01" path="res://Scripts/camera_controller.gd" id="1_go701"]
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_yp4wr"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_go701"]
+size = Vector2(515, 177)
 
 [node name="World" type="Node2D" unique_id=137419536]
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1224822444]
 position = Vector2(-3, -25)
-zoom = Vector2(4, 4)
+zoom = Vector2(3, 3)
+script = ExtResource("1_go701")
 
 [node name="Polygon2D" type="Polygon2D" parent="Camera2D" unique_id=1827766836]
-position = Vector2(27, -54)
-polygon = PackedVector2Array(-279, -48, 234, -48, 235.0857, 127.97873, -280.73953, 126.36306)
+position = Vector2(68, 15)
+polygon = PackedVector2Array(-345.9995, -155, 232.00049, -158, 235.0857, 127.97873, -349.9995, 128)
 uv = PackedVector2Array(-279, -48, 234, -48, 235.0857, 127.97873, -283.98175, 127.97873)
 
 [node name="Floor" type="StaticBody2D" parent="." unique_id=1998316159]
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Floor" unique_id=1140790005]
+position = Vector2(84, 77)
 shape = SubResource("WorldBoundaryShape2D_yp4wr")
 
-[node name="Sprite2D" type="Sprite2D" parent="Floor" unique_id=1867067270]
+[node name="Squirrel" parent="." unique_id=1920125335 instance=ExtResource("1_a02cp")]
+position = Vector2(0, -31)
 
-[node name="Polygon2D" type="Polygon2D" parent="Floor" unique_id=842272681]
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=991404087]
+
+[node name="Polygon2D" type="Polygon2D" parent="StaticBody2D" unique_id=842272681]
 position = Vector2(-141, 48)
 color = Color(0.09464914, 0.15941176, 0.018409783, 1)
 polygon = PackedVector2Array(-279, -48, 234, -48, 235.0857, 127.97873, -280.73953, 126.36306)
 uv = PackedVector2Array(-279, -48, 234, -48, 235.0857, 127.97873, -283.98175, 127.97873)
 
-[node name="Squirrel" parent="." unique_id=1920125335 instance=ExtResource("1_a02cp")]
-position = Vector2(0, -31)
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=617404148]
+position = Vector2(-163.5, 88.5)
+shape = SubResource("RectangleShape2D_go701")

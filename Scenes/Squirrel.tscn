@@ -16,16 +16,16 @@ position = Vector2(-4, 6)
 shape = SubResource("CapsuleShape2D_f0lvx")
 
 [node name="BodyAnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=351282501]
+position = Vector2(-4.7499995, -0.24999999)
 scale = Vector2(0.1, 0.1)
 sprite_frames = ExtResource("1_f0lvx")
-animation = &"sitting"
+animation = &"flying"
 autoplay = "sitting"
 
 [node name="TailAnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1442161478]
-visible = false
-position = Vector2(0, 0.7)
+position = Vector2(-4.7499995, 0.45)
 scale = Vector2(0.1, 0.1)
 sprite_frames = ExtResource("3_mp62m")
 autoplay = "default"
-frame_progress = 0.39695498
+frame_progress = 0.737969
 speed_scale = 3.0
