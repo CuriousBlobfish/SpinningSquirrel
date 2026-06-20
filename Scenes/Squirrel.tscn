@@ -27,5 +27,5 @@ position = Vector2(0, 0.7)
 scale = Vector2(0.1, 0.1)
 sprite_frames = ExtResource("3_mp62m")
 autoplay = "default"
-frame_progress = 0.33524466
+frame_progress = 0.9711704
 speed_scale = 3.0
