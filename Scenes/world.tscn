@@ -14,6 +14,14 @@ gradient = SubResource("Gradient_8j60k")
 fill_from = Vector2(1, 0.09565217)
 fill_to = Vector2(1, 1)
 
+[sub_resource type="Gradient" id="Gradient_k7acu"]
+offsets = PackedFloat32Array(0.18674698, 0.560241, 0.75301206)
+colors = PackedColorArray(0.53333336, 0.827451, 0.83137256, 0.5882353, 0.9760684, 0.99115133, 0.99135244, 0.47662142, 0, 0, 0, 0.47058824)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_5v1tr"]
+gradient = SubResource("Gradient_k7acu")
+fill_from = Vector2(1, 1)
+
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_8j60k"]
 
 [sub_resource type="Gradient" id="Gradient_fo5ed"]
@@ -308,6 +316,185 @@ position = Vector2(-5.9999995, -73.00001)
 scale = Vector2(0.1, 0.1)
 texture = ExtResource("1_8j60k")
 
+[node name="BackgroundRow4" type="Node2D" parent="Background" unique_id=2024561560]
+position = Vector2(0, -1015)
+
+[node name="Background" type="Node2D" parent="Background/BackgroundRow4" unique_id=1491444720]
+position = Vector2(-3, 0)
+
+[node name="Sprite2D2" type="Sprite2D" parent="Background/BackgroundRow4/Background" unique_id=1898817020]
+position = Vector2(-3.9999924, -72.5)
+scale = Vector2(7.9374995, 5.3281245)
+texture = SubResource("GradientTexture2D_fo5ed")
+
+[node name="Sprite2D" type="Sprite2D" parent="Background/BackgroundRow4/Background" unique_id=506464771]
+modulate = Color(2.9289904, 2.9289904, 2.9289904, 0.08627451)
+position = Vector2(-3.9999998, -72.99999)
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("1_8j60k")
+
+[node name="Background2" type="Node2D" parent="Background/BackgroundRow4" unique_id=1431044539]
+position = Vector2(505, 0)
+
+[node name="Sprite2D2" type="Sprite2D" parent="Background/BackgroundRow4/Background2" unique_id=856495903]
+position = Vector2(-3.9999924, -72.5)
+scale = Vector2(7.9374995, 5.3281245)
+texture = SubResource("GradientTexture2D_fo5ed")
+
+[node name="Sprite2D" type="Sprite2D" parent="Background/BackgroundRow4/Background2" unique_id=696706773]
+modulate = Color(2.9289904, 2.9289904, 2.9289904, 0.08627451)
+position = Vector2(-3.9999998, -72.99999)
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("1_8j60k")
+
+[node name="Background5" type="Node2D" parent="Background/BackgroundRow4" unique_id=492763952]
+position = Vector2(-510, 0)
+
+[node name="Sprite2D2" type="Sprite2D" parent="Background/BackgroundRow4/Background5" unique_id=594575928]
+position = Vector2(-3.9999924, -72.5)
+scale = Vector2(7.9374995, 5.3281245)
+texture = SubResource("GradientTexture2D_fo5ed")
+
+[node name="Sprite2D" type="Sprite2D" parent="Background/BackgroundRow4/Background5" unique_id=750107988]
+modulate = Color(2.9289904, 2.9289904, 2.9289904, 0.08627451)
+position = Vector2(-3.9999998, -72.99999)
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("1_8j60k")
+
+[node name="Background7" type="Node2D" parent="Background/BackgroundRow4" unique_id=1946524487]
+position = Vector2(1518, 0)
+
+[node name="Sprite2D2" type="Sprite2D" parent="Background/BackgroundRow4/Background7" unique_id=1832617626]
+position = Vector2(-3.9999924, -72.5)
+scale = Vector2(7.9374995, 5.3281245)
+texture = SubResource("GradientTexture2D_fo5ed")
+
+[node name="Sprite2D" type="Sprite2D" parent="Background/BackgroundRow4/Background7" unique_id=1545273257]
+modulate = Color(2.9289904, 2.9289904, 2.9289904, 0.08627451)
+position = Vector2(-3.9999998, -72.99999)
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("1_8j60k")
+
+[node name="Background8" type="Node2D" parent="Background/BackgroundRow4" unique_id=624994243]
+position = Vector2(2026, 0)
+
+[node name="Sprite2D2" type="Sprite2D" parent="Background/BackgroundRow4/Background8" unique_id=1470504565]
+position = Vector2(-3.9999924, -72.5)
+scale = Vector2(7.9374995, 5.3281245)
+texture = SubResource("GradientTexture2D_fo5ed")
+
+[node name="Sprite2D" type="Sprite2D" parent="Background/BackgroundRow4/Background8" unique_id=1348152148]
+modulate = Color(2.9289904, 2.9289904, 2.9289904, 0.08627451)
+position = Vector2(-3.9999998, -72.99999)
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("1_8j60k")
+
+[node name="Background10" type="Node2D" parent="Background/BackgroundRow4" unique_id=1337945475]
+position = Vector2(1011, 0)
+
+[node name="Sprite2D2" type="Sprite2D" parent="Background/BackgroundRow4/Background10" unique_id=1682659842]
+position = Vector2(-3.9999924, -72.5)
+scale = Vector2(7.9374995, 5.3281245)
+texture = SubResource("GradientTexture2D_fo5ed")
+
+[node name="Sprite2D" type="Sprite2D" parent="Background/BackgroundRow4/Background10" unique_id=342947938]
+modulate = Color(2.9289904, 2.9289904, 2.9289904, 0.08627451)
+position = Vector2(-5.9999995, -73.00001)
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("1_8j60k")
+
+[node name="BackgroundRow5" type="Node2D" parent="Background" unique_id=2064303273]
+position = Vector2(0, -1355)
+
+[node name="Background" type="Node2D" parent="Background/BackgroundRow5" unique_id=1033702894]
+position = Vector2(-3, 0)
+
+[node name="Sprite2D2" type="Sprite2D" parent="Background/BackgroundRow5/Background" unique_id=436898619]
+position = Vector2(-3.9999924, -72.5)
+scale = Vector2(7.9374995, 5.3281245)
+texture = SubResource("GradientTexture2D_fo5ed")
+
+[node name="Sprite2D" type="Sprite2D" parent="Background/BackgroundRow5/Background" unique_id=894858378]
+modulate = Color(2.9289904, 2.9289904, 2.9289904, 0.08627451)
+position = Vector2(-3.9999998, -72.99999)
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("1_8j60k")
+
+[node name="Background2" type="Node2D" parent="Background/BackgroundRow5" unique_id=1832200082]
+position = Vector2(505, 0)
+
+[node name="Sprite2D2" type="Sprite2D" parent="Background/BackgroundRow5/Background2" unique_id=2100070782]
+position = Vector2(-3.9999924, -72.5)
+scale = Vector2(7.9374995, 5.3281245)
+texture = SubResource("GradientTexture2D_fo5ed")
+
+[node name="Sprite2D" type="Sprite2D" parent="Background/BackgroundRow5/Background2" unique_id=367003985]
+modulate = Color(2.9289904, 2.9289904, 2.9289904, 0.08627451)
+position = Vector2(-3.9999998, -72.99999)
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("1_8j60k")
+
+[node name="Background5" type="Node2D" parent="Background/BackgroundRow5" unique_id=67256638]
+position = Vector2(-510, 0)
+
+[node name="Sprite2D2" type="Sprite2D" parent="Background/BackgroundRow5/Background5" unique_id=517728406]
+position = Vector2(-3.9999924, -72.5)
+scale = Vector2(7.9374995, 5.3281245)
+texture = SubResource("GradientTexture2D_fo5ed")
+
+[node name="Sprite2D" type="Sprite2D" parent="Background/BackgroundRow5/Background5" unique_id=192992106]
+modulate = Color(2.9289904, 2.9289904, 2.9289904, 0.08627451)
+position = Vector2(-3.9999998, -72.99999)
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("1_8j60k")
+
+[node name="Background7" type="Node2D" parent="Background/BackgroundRow5" unique_id=1812353935]
+position = Vector2(1518, 0)
+
+[node name="Sprite2D2" type="Sprite2D" parent="Background/BackgroundRow5/Background7" unique_id=413348112]
+position = Vector2(-3.9999924, -72.5)
+scale = Vector2(7.9374995, 5.3281245)
+texture = SubResource("GradientTexture2D_fo5ed")
+
+[node name="Sprite2D" type="Sprite2D" parent="Background/BackgroundRow5/Background7" unique_id=1623408773]
+modulate = Color(2.9289904, 2.9289904, 2.9289904, 0.08627451)
+position = Vector2(-3.9999998, -72.99999)
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("1_8j60k")
+
+[node name="Background8" type="Node2D" parent="Background/BackgroundRow5" unique_id=1616860671]
+position = Vector2(2026, 0)
+
+[node name="Sprite2D2" type="Sprite2D" parent="Background/BackgroundRow5/Background8" unique_id=1630729692]
+position = Vector2(-3.9999924, -72.5)
+scale = Vector2(7.9374995, 5.3281245)
+texture = SubResource("GradientTexture2D_fo5ed")
+
+[node name="Sprite2D" type="Sprite2D" parent="Background/BackgroundRow5/Background8" unique_id=807856255]
+modulate = Color(2.9289904, 2.9289904, 2.9289904, 0.08627451)
+position = Vector2(-3.9999998, -72.99999)
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("1_8j60k")
+
+[node name="Background10" type="Node2D" parent="Background/BackgroundRow5" unique_id=518209449]
+position = Vector2(1011, 0)
+
+[node name="Sprite2D2" type="Sprite2D" parent="Background/BackgroundRow5/Background10" unique_id=724345305]
+position = Vector2(-3.9999924, -72.5)
+scale = Vector2(7.9374995, 5.3281245)
+texture = SubResource("GradientTexture2D_fo5ed")
+
+[node name="Sprite2D" type="Sprite2D" parent="Background/BackgroundRow5/Background10" unique_id=517403445]
+modulate = Color(2.9289904, 2.9289904, 2.9289904, 0.08627451)
+position = Vector2(-5.9999995, -73.00001)
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("1_8j60k")
+
+[node name="GradientSprite" type="Sprite2D" parent="Background" unique_id=672157579]
+position = Vector2(522, -754)
+scale = Vector2(-83.38814, 27.74956)
+texture = SubResource("GradientTexture2D_5v1tr")
+
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1224822444]
 position = Vector2(-3, -25)
 zoom = Vector2(9, 9)
@@ -331,7 +518,8 @@ scale = Vector2(63.857502, 5.3281245)
 texture = SubResource("GradientTexture2D_5ukr8")
 
 [node name="Cieling" type="StaticBody2D" parent="." unique_id=193661720]
-position = Vector2(0, -617)
+process_mode = 4
+position = Vector2(0, -553)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Cieling" unique_id=239644668]
 position = Vector2(84, 77)
@@ -343,8 +531,9 @@ position = Vector2(723.00006, -94.000015)
 scale = Vector2(61.9775, 5.3281245)
 texture = SubResource("GradientTexture2D_k7acu")
 
-[node name="Squirrel" parent="." unique_id=1920125335 instance=ExtResource("1_a02cp")]
-position = Vector2(0, -31)
+[node name="Squirrel" parent="." unique_id=1920125335 node_paths=PackedStringArray("ceiling") instance=ExtResource("1_a02cp")]
+position = Vector2(-10, -83)
+ceiling = NodePath("../Cieling")
 
 [node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=991404087]
 

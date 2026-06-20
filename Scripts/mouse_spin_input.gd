@@ -3,12 +3,14 @@ extends Node
 
 signal circle_detected(circle_score: float, average_speed: float)
 
+const EMIT_COOLDOWN : float = 0.2
 const MAX_POINTS : int = 200
 const MIN_POINTS : int = 20
 const REQUIRED_ROTATION : float = TAU * 0.9 # ~324 degrees
 
 var points: Array[Vector2] = []
 var speeds: Array[float] = []
+var emit_cooldown_timer : float = EMIT_COOLDOWN
 
 func _input(event: InputEvent) -> void:
 	if event is InputEventMouseMotion:
@@ -22,7 +24,12 @@ func _input(event: InputEvent) -> void:
 			speeds.pop_front()
 
 		_check_for_circle()
-		
+
+func _process(delta: float) -> void:
+	emit_cooldown_timer -= delta
+	if emit_cooldown_timer < 0:
+		emit_cooldown_timer = 0
+
 func _check_for_circle() -> void:
 	if points.size() < MIN_POINTS:
 		return
@@ -86,7 +93,9 @@ func _check_for_circle() -> void:
 
 		avg_speed /= speeds.size()
 
-		circle_detected.emit(circle_score, avg_speed)
+		if emit_cooldown_timer <= 0:
+			circle_detected.emit(circle_score, avg_speed)
+		emit_cooldown_timer = EMIT_COOLDOWN
 
 		points.clear()
 		speeds.clear()

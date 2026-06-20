@@ -7,6 +7,8 @@ const ROTATION_FRICTION : float = 0.06
 
 var rotation_speed : float = 0
 
+@export var ceiling : Node2D
+
 @onready var body_animated_sprite_2d: AnimatedSprite2D = $BodyAnimatedSprite2D
 @onready var tail_animated_sprite_2d: AnimatedSprite2D = $TailAnimatedSprite2D
 @onready var mouse_spin_input: MouseSpinInput = $"../MouseSpinInput"
@@ -15,7 +17,15 @@ func _ready() -> void:
 	mouse_spin_input.circle_detected.connect(on_circle_drawn)
 	
 func on_circle_drawn(circle_score: float, average_speed: float) -> void:
-	velocity.y += JUMP_VELOCITY
+	print(self.global_position.y,  ceiling.global_position.y)
+	var below_cieling : bool = self.global_position.y > ceiling.global_position.y
+	if below_cieling:
+		velocity.y += JUMP_VELOCITY
+	else:
+		var distance_above_cieling : float = abs(self.global_position.y - ceiling.global_position.y)
+		var jump_vel : float = JUMP_VELOCITY - distance_above_cieling
+		jump_vel = jump_vel if jump_vel >= 0 else 0
+		velocity.y += jump_vel
 	rotation_speed += ROTATION_BOOST
 
 func _process(delta: float) -> void:
