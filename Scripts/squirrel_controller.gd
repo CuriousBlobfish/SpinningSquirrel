@@ -3,7 +3,7 @@ extends CharacterBody2D
 const SPEED: float = 300.0
 const JUMP_VELOCITY : float = -100.0
 const ROTATION_BOOST : float = 2
-const ROTATION_FRICTION : float = 0.05
+const ROTATION_FRICTION : float = 0.06
 
 var rotation_speed : float = 0
 
@@ -54,7 +54,7 @@ func _physics_process(delta: float) -> void:
 			body_animated_sprite_2d.flip_h = false
 			tail_animated_sprite_2d.flip_h = false
 	else:
-		velocity.x = move_toward(velocity.x, 0, SPEED)
+		velocity.x = 0
 
 
 	move_and_slide()
