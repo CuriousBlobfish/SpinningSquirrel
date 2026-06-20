@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://c57nrcoxdhq40"]
+
+[ext_resource type="SpriteFrames" uid="uid://cyprq3aq2c23g" path="res://Assets/SpriteFrames/SquirrelBody.tres" id="1_f0lvx"]
+[ext_resource type="Script" uid="uid://cb84r0bbtuwgr" path="res://Scripts/squirrel_controller.gd" id="1_liilx"]
+[ext_resource type="SpriteFrames" uid="uid://ckbba0xyved4" path="res://Assets/SpriteFrames/SquirrelTail.tres" id="3_mp62m"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_f0lvx"]
+radius = 7.0
+height = 26.0
+
+[node name="Squirrel" type="CharacterBody2D" unique_id=1920125335]
+script = ExtResource("1_liilx")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1071328988]
+position = Vector2(-4, 6)
+shape = SubResource("CapsuleShape2D_f0lvx")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=351282501]
+scale = Vector2(0.1, 0.1)
+sprite_frames = ExtResource("1_f0lvx")
+animation = &"sitting"
+autoplay = "sitting"
+
+[node name="AnimatedSprite2D2" type="AnimatedSprite2D" parent="." unique_id=1442161478]
+visible = false
+position = Vector2(0, 0.7)
+scale = Vector2(0.1, 0.1)
+sprite_frames = ExtResource("3_mp62m")
+autoplay = "default"
+frame_progress = 0.33524466
+speed_scale = 3.0

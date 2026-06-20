@@ -1,0 +1,34 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://cyprq3aq2c23g"]
+
+[ext_resource type="Texture2D" uid="uid://dfs7csa0l1wt0" path="res://Assets/Textures/SquirrelBody1 .png" id="1_3lj3m"]
+[ext_resource type="Texture2D" uid="uid://dguxg2oabjx0t" path="res://Assets/Textures/SquirrelBody2 .png" id="2_i8dpg"]
+[ext_resource type="Texture2D" uid="uid://c5oi1dh0miiyd" path="res://Assets/Textures/SquirrelBody3 .png" id="3_s0hni"]
+[ext_resource type="Texture2D" uid="uid://gpco5k47htrp" path="res://Assets/Textures/SquirrelSitting .png" id="4_i8dpg"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_3lj3m")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_i8dpg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_s0hni")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_i8dpg")
+}],
+"loop": true,
+"name": &"flying",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_i8dpg")
+}],
+"loop": true,
+"name": &"sitting",
+"speed": 5.0
+}]
