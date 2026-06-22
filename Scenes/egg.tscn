@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://cj5yss8m6tymt"]
+
+[ext_resource type="Texture2D" uid="uid://cicef8q2sdwm0" path="res://Assets/Textures/Egg.png" id="1_jdgtd"]
+
+[node name="egg" type="RigidBody2D" unique_id=568741126]
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=1722492292]
+polygon = PackedVector2Array(-1, -3, 2, -3, 3.7, -2, 4, 0, 3.7, 1, 1, 3, -2, 3, -4, 1, -4, -1, -3, -2)
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1214219016]
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("1_jdgtd")

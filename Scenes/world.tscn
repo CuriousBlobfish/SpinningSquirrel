@@ -1,10 +1,13 @@
 [gd_scene format=3 uid="uid://dxjm674omostf"]
 
 [ext_resource type="Texture2D" uid="uid://blf2kmnuroobp" path="res://Assets/Textures/polkadotBackground.png" id="1_8j60k"]
-[ext_resource type="PackedScene" uid="uid://c57nrcoxdhq40" path="res://Scenes/Squirrel.tscn" id="1_a02cp"]
+[ext_resource type="PackedScene" uid="uid://c57nrcoxdhq40" path="res://Scenes/squirrel.tscn" id="1_a02cp"]
 [ext_resource type="Script" uid="uid://b5jv5logixm01" path="res://Scripts/camera_controller.gd" id="1_go701"]
 [ext_resource type="Script" uid="uid://bmv6p2b4rr8ig" path="res://Scripts/mouse_spin_input.gd" id="3_5a7ea"]
 [ext_resource type="Texture2D" uid="uid://bkbcby4xhpo8i" path="res://Assets/Textures/Mouse spin .png" id="5_fo5ed"]
+[ext_resource type="PackedScene" uid="uid://d2oamrll88oa5" path="res://Scenes/bottle.tscn" id="6_5ukr8"]
+[ext_resource type="PackedScene" uid="uid://cr83jmpfsjvuf" path="res://Scenes/pigeon.tscn" id="7_o06y3"]
+[ext_resource type="PackedScene" uid="uid://cj5yss8m6tymt" path="res://Scenes/egg.tscn" id="8_k7acu"]
 
 [sub_resource type="Gradient" id="Gradient_8j60k"]
 colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 1)
@@ -643,3 +646,37 @@ texture = ExtResource("5_fo5ed")
 [node name="MouseSpinInput" type="Node" parent="." unique_id=453191919]
 script = ExtResource("3_5a7ea")
 metadata/_custom_type_script = "uid://bmv6p2b4rr8ig"
+
+[node name="Bottle" parent="." unique_id=1190796058 instance=ExtResource("6_5ukr8")]
+position = Vector2(-284, -187)
+
+[node name="Bottle2" parent="." unique_id=1592493626 instance=ExtResource("6_5ukr8")]
+position = Vector2(-242.99997, -205)
+rotation = -5.8485985
+
+[node name="Bottle3" parent="." unique_id=674555379 instance=ExtResource("6_5ukr8")]
+position = Vector2(-210, -229.99998)
+rotation = 3.3580134
+
+[node name="Bottle4" parent="." unique_id=1699139564 instance=ExtResource("6_5ukr8")]
+position = Vector2(-310, -245.99998)
+rotation = 2.7680922
+
+[node name="Bottle5" parent="." unique_id=1696337409 instance=ExtResource("6_5ukr8")]
+position = Vector2(-252, -248.99998)
+rotation = 2.1135938
+
+[node name="Bottle6" parent="." unique_id=1165783334 instance=ExtResource("6_5ukr8")]
+position = Vector2(-274, -221.99998)
+rotation = -5.0422564
+
+[node name="Pigeon" parent="." unique_id=1978308311 instance=ExtResource("7_o06y3")]
+position = Vector2(90, -93)
+animation = "sitting"
+
+[node name="Pigeon2" parent="." unique_id=1476518771 instance=ExtResource("7_o06y3")]
+position = Vector2(96, -304)
+animation = "flying"
+
+[node name="egg" parent="." unique_id=568741126 instance=ExtResource("8_k7acu")]
+position = Vector2(-182, -174)

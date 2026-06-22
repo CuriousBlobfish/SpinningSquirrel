@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://beokdpbl2k25i"
-path="res://.godot/imported/Squirrel.svg-9d96e03a6eb04adce428e0088c3f8e91.ctex"
+uid="uid://1p65wd0r4mkd"
+path="res://.godot/imported/BabySquirrel.png-2c1f502aab17da4b8510c28d5f6cb299.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Textures/Squirrel.svg"
-dest_files=["res://.godot/imported/Squirrel.svg-9d96e03a6eb04adce428e0088c3f8e91.ctex"]
+source_file="res://Assets/Textures/BabySquirrel.png"
+dest_files=["res://.godot/imported/BabySquirrel.png-2c1f502aab17da4b8510c28d5f6cb299.ctex"]
 
 [params]
 
@@ -38,6 +38,3 @@ process/hdr_as_srgb=false
 process/hdr_clamp_exposure=false
 process/size_limit=0
 detect_3d/compress_to=1
-svg/scale=1.0
-editor/scale_with_editor_scale=false
-editor/convert_colors_with_editor_theme=false

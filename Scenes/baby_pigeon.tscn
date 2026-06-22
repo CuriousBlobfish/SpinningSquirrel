@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://b5y3j8hd0mhp4"]
+
+[ext_resource type="Texture2D" uid="uid://b5uuenw1kriro" path="res://Assets/Textures/BabyPigeon.png" id="1_kqs33"]
+
+[node name="BabyPigeon" type="Node2D" unique_id=823928489]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1464017660]
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("1_kqs33")
