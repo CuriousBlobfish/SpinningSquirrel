@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://eo6bvlypsoxi"]
+
+[ext_resource type="Texture2D" uid="uid://dipfqxq8xdbb0" path="res://Assets/Textures/Environments/Tower.png" id="1_iooj1"]
+
+[node name="Tower" type="Node2D" unique_id=335532414]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1151648675]
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("1_iooj1")
