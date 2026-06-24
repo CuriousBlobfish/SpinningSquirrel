@@ -587,7 +587,7 @@ uv = PackedVector2Array(-279, -48, 234, -48, 235.0857, 127.97873, -283.98175, 12
 
 [node name="Cieling" type="StaticBody2D" parent="BehindSquirrel" unique_id=193661720]
 process_mode = 4
-position = Vector2(-1, -553)
+position = Vector2(-1, -1043)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="BehindSquirrel/Cieling" unique_id=239644668]
 position = Vector2(84, 77)
@@ -648,7 +648,7 @@ position = Vector2(89, -197)
 animation = "sitting"
 
 [node name="Pigeon2" parent="InFrontOfSquirrel" unique_id=1476518771 instance=ExtResource("7_o06y3")]
-position = Vector2(332, -304)
+position = Vector2(332, -295)
 animation = "flying"
 
 [node name="egg" parent="InFrontOfSquirrel" unique_id=568741126 instance=ExtResource("8_k7acu")]
