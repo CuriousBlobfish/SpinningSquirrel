@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://cx0kic6bllha3"]
+
+[ext_resource type="Texture2D" uid="uid://bgkktaankb4li" path="res://Assets/Textures/Environments/TutorialLevel.png" id="1_51si0"]
+
+[node name="TutorialLevel" type="Node2D" unique_id=997127473]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1136312672]
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("1_51si0")

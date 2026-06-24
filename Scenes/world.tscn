@@ -8,6 +8,7 @@
 [ext_resource type="PackedScene" uid="uid://d2oamrll88oa5" path="res://Scenes/bottle.tscn" id="6_5ukr8"]
 [ext_resource type="PackedScene" uid="uid://cr83jmpfsjvuf" path="res://Scenes/pigeon.tscn" id="7_o06y3"]
 [ext_resource type="PackedScene" uid="uid://cj5yss8m6tymt" path="res://Scenes/egg.tscn" id="8_k7acu"]
+[ext_resource type="PackedScene" uid="uid://cx0kic6bllha3" path="res://Scenes/Environment/tutorial_level.tscn" id="9_5v1tr"]
 
 [sub_resource type="Gradient" id="Gradient_8j60k"]
 colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 1)
@@ -680,3 +681,6 @@ animation = "flying"
 
 [node name="egg" parent="." unique_id=568741126 instance=ExtResource("8_k7acu")]
 position = Vector2(-182, -174)
+
+[node name="TutorialLevel" parent="." unique_id=997127473 instance=ExtResource("9_5v1tr")]
+position = Vector2(335, 185)
