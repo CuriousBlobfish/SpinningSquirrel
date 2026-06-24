@@ -2,8 +2,13 @@
 
 [ext_resource type="Texture2D" uid="uid://bgkktaankb4li" path="res://Assets/Textures/Environments/TutorialLevel.png" id="1_51si0"]
 
-[node name="TutorialLevel" type="Node2D" unique_id=997127473]
+[node name="TutorialLevel" type="StaticBody2D" unique_id=45142242]
+scale = Vector2(0.7, 0.7)
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1136312672]
 scale = Vector2(0.5, 0.5)
 texture = ExtResource("1_51si0")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=895378869]
+scale = Vector2(0.5, 0.5)
+polygon = PackedVector2Array(-954, -1622, -1559, -1618, -1559, 1623, 1550, 1623, 1530, -1190, 902, -1194, 902, -372, 498, -350, 132, -350, 132, -876, -46, -898, -52, -662, -250, -668, -244, -508, -446, -512, -458, -368, -958, -372)

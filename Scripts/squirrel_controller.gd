@@ -11,7 +11,7 @@ var rotation_speed : float = 0
 
 @onready var body_animated_sprite_2d: AnimatedSprite2D = $BodyAnimatedSprite2D
 @onready var tail_animated_sprite_2d: AnimatedSprite2D = $TailAnimatedSprite2D
-@onready var mouse_spin_input: MouseSpinInput = $"../MouseSpinInput"
+@onready var mouse_spin_input: MouseSpinInput = $"MouseSpinInput"
 
 func _ready() -> void:
 	mouse_spin_input.circle_detected.connect(on_circle_drawn)

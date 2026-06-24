@@ -3,6 +3,7 @@
 [ext_resource type="SpriteFrames" uid="uid://cyprq3aq2c23g" path="res://Assets/SpriteFrames/SquirrelBody.tres" id="1_f0lvx"]
 [ext_resource type="Script" uid="uid://cb84r0bbtuwgr" path="res://Scripts/squirrel_controller.gd" id="1_liilx"]
 [ext_resource type="SpriteFrames" uid="uid://ckbba0xyved4" path="res://Assets/SpriteFrames/SquirrelTail.tres" id="3_mp62m"]
+[ext_resource type="Script" uid="uid://bmv6p2b4rr8ig" path="res://Scripts/mouse_spin_input.gd" id="4_y0ng0"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_f0lvx"]
 radius = 7.0
@@ -29,3 +30,7 @@ sprite_frames = ExtResource("3_mp62m")
 autoplay = "default"
 frame_progress = 0.18035914
 speed_scale = 3.0
+
+[node name="MouseSpinInput" type="Node" parent="." unique_id=909266955]
+script = ExtResource("4_y0ng0")
+metadata/_custom_type_script = "uid://bmv6p2b4rr8ig"

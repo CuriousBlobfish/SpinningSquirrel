@@ -1,6 +1,6 @@
 extends Camera2D
 
-@onready var squirrel: CharacterBody2D = $"../Squirrel"
+@export var squirrel: CharacterBody2D
 
 func _process(delta: float) -> void:
 	self.global_position = squirrel.global_position
