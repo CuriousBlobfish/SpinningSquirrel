@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://dgc855hu5fted"]
+
+[ext_resource type="Texture2D" uid="uid://f22xcpvu56m6" path="res://Assets/Textures/Environments/Pit.png" id="1_al4k0"]
+
+[node name="Pit" type="StaticBody2D" unique_id=45142242]
+scale = Vector2(0.7, 0.7)
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1136312672]
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("1_al4k0")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=289052128]
+scale = Vector2(0.5, 0.5)
+polygon = PackedVector2Array(693, -1416, 566.1, -1416, 539.30005, -1411, 534.5, -1411, 478.5, -1381, 474.80005, -1381, 392.69995, -1297, 388.90002, -1297, 221, -817.7, 221, -817.1, 157.90002, -724, 71.099976, -674.3, -93.70001, -685, -96.599976, -685, -199.5, -735.9, -340, -998.2, -367, -1086.6, -367, -1090.5, -442, -1231.5, -442, -1235.3, -570, -1357.3, -570, -1360.6, -674.9, -1406, -693, -1406, -693, -1386.1, -692, -1385.6, -687.1, 1416, 671.9, 1416, 664, -1327, 664, -1398.8, 693, -1401.2)
