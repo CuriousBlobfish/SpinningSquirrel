@@ -3,6 +3,7 @@
 [ext_resource type="Texture2D" uid="uid://blf2kmnuroobp" path="res://Assets/Textures/polkadotBackground.png" id="1_8j60k"]
 [ext_resource type="PackedScene" uid="uid://c57nrcoxdhq40" path="res://Scenes/squirrel.tscn" id="1_a02cp"]
 [ext_resource type="Script" uid="uid://b5jv5logixm01" path="res://Scripts/camera_controller.gd" id="1_go701"]
+[ext_resource type="Texture2D" uid="uid://bc3f0sccpq2ci" path="res://Assets/Textures/Environments/Box.png" id="2_e0ngr"]
 [ext_resource type="PackedScene" uid="uid://ctn4cowj48i23" path="res://Scenes/Environment/powerlines.tscn" id="2_ikia7"]
 [ext_resource type="PackedScene" uid="uid://eo6bvlypsoxi" path="res://Scenes/Environment/tower.tscn" id="5_7yui6"]
 [ext_resource type="Texture2D" uid="uid://bkbcby4xhpo8i" path="res://Assets/Textures/Mouse spin .png" id="5_fo5ed"]
@@ -572,6 +573,19 @@ texture = SubResource("GradientTexture2D_5v1tr")
 
 [node name="BehindTerrain" type="Node2D" parent="." unique_id=698899328]
 
+[node name="Box" type="Sprite2D" parent="BehindTerrain" unique_id=531929920]
+modulate = Color(0.5370113, 0.5370113, 0.5370113, 1)
+position = Vector2(-316, -248)
+rotation = 1.5707964
+texture = ExtResource("2_e0ngr")
+
+[node name="Box2" type="Sprite2D" parent="BehindTerrain" unique_id=876572247]
+modulate = Color(0.5370113, 0.5370113, 0.5370113, 1)
+position = Vector2(930, -82.00006)
+rotation = 1.5707964
+scale = Vector2(7, 1.6)
+texture = ExtResource("2_e0ngr")
+
 [node name="Camera2D" type="Camera2D" parent="BehindTerrain" unique_id=1224822444 node_paths=PackedStringArray("squirrel")]
 position = Vector2(-4, -25)
 zoom = Vector2(9, 9)
@@ -621,6 +635,7 @@ position = Vector2(2143.0002, 43)
 position = Vector2(938.99994, 122.99999)
 
 [node name="WindowSmash" type="Sprite2D" parent="Terrain" unique_id=694846331]
+modulate = Color(0.26657522, 0.2665752, 0.2665752, 1)
 position = Vector2(-228, -405)
 scale = Vector2(0.35, 0.35)
 texture = ExtResource("9_c5t2i")

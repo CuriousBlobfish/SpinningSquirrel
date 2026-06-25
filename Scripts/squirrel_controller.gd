@@ -1,4 +1,4 @@
-extends CharacterBody2D
+class_name Squirrel extends CharacterBody2D
 
 const SPEED: float = 300.0
 const JUMP_VELOCITY : float = -80.0
@@ -17,7 +17,6 @@ func _ready() -> void:
 	mouse_spin_input.circle_detected.connect(on_circle_drawn)
 	
 func on_circle_drawn(circle_score: float, average_speed: float) -> void:
-	print(self.global_position.y,  ceiling.global_position.y)
 	var below_cieling : bool = self.global_position.y > ceiling.global_position.y
 	if below_cieling:
 		velocity.y += JUMP_VELOCITY
@@ -61,6 +60,14 @@ func _physics_process(delta: float) -> void:
 			tail_animated_sprite_2d.flip_h = false
 	else:
 		velocity.x = 0
-
-
 	move_and_slide()
+	
+	for i: int in get_slide_collision_count():
+		var collision : KinematicCollision2D = get_slide_collision(i)
+		var collider : Object = collision.get_collider()
+
+		if collider is Powerlines:
+			kill()
+
+func kill() -> void:
+	print("dead")

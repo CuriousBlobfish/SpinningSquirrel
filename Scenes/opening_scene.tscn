@@ -8,7 +8,6 @@
 [ext_resource type="PackedScene" uid="uid://ctn4cowj48i23" path="res://Scenes/Environment/powerlines.tscn" id="3_rr3k5"]
 [ext_resource type="PackedScene" uid="uid://eo6bvlypsoxi" path="res://Scenes/Environment/tower.tscn" id="3_xletw"]
 [ext_resource type="PackedScene" uid="uid://cbo2gyv4cjexp" path="res://Scenes/baby_squirrel.tscn" id="4_cepbg"]
-[ext_resource type="Texture2D" uid="uid://cvs2jajt8lle2" path="res://Assets/Textures/SmashInWindow.png" id="4_rr3k5"]
 [ext_resource type="Texture2D" uid="uid://blf2kmnuroobp" path="res://Assets/Textures/polkadotBackground.png" id="4_wrk48"]
 [ext_resource type="PackedScene" uid="uid://b5y3j8hd0mhp4" path="res://Scenes/baby_pigeon.tscn" id="5_xletw"]
 [ext_resource type="Texture2D" uid="uid://gpco5k47htrp" path="res://Assets/Textures/SquirrelSitting .png" id="6_rr3k5"]
@@ -570,11 +569,6 @@ scale = Vector2(3.5, 3.5)
 [node name="Tower" parent="." unique_id=335532414 instance=ExtResource("3_xletw")]
 position = Vector2(2213, -640)
 scale = Vector2(10, 10)
-
-[node name="WindowSmash" type="Sprite2D" parent="." unique_id=1546418815]
-position = Vector2(3347.0002, 522.99994)
-scale = Vector2(5, 5)
-texture = ExtResource("4_rr3k5")
 
 [node name="Scene1" type="Node2D" parent="." unique_id=277027210]
 position = Vector2(-1106, 410)

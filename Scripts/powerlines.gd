@@ -1,0 +1,1 @@
+class_name Powerlines extends StaticBody2D
