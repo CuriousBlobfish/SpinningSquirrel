@@ -7,6 +7,8 @@ const ROTATION_FRICTION : float = 0.06
 
 var rotation_speed : float = 0
 
+var spawn_location : Vector2
+
 @export var ceiling : Node2D
 
 @onready var body_animated_sprite_2d: AnimatedSprite2D = $BodyAnimatedSprite2D
@@ -15,6 +17,7 @@ var rotation_speed : float = 0
 
 func _ready() -> void:
 	mouse_spin_input.circle_detected.connect(on_circle_drawn)
+	spawn_location = self.global_position
 	
 func on_circle_drawn(circle_score: float, average_speed: float) -> void:
 	var below_cieling : bool = self.global_position.y > ceiling.global_position.y
@@ -70,4 +73,5 @@ func _physics_process(delta: float) -> void:
 			kill()
 
 func kill() -> void:
+	self.global_position = spawn_location
 	print("dead")

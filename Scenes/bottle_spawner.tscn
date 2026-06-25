@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://c5fehccd84c4p"]
+
+[ext_resource type="Script" uid="uid://g3mufeh8fn65" path="res://Scripts/bottle_spawner.gd" id="1_h7mg8"]
+[ext_resource type="PackedScene" uid="uid://d2oamrll88oa5" path="res://Scenes/bottle.tscn" id="2_umut8"]
+
+[node name="BottleSpawner" type="Node2D" unique_id=337283080]
+script = ExtResource("1_h7mg8")
+bottle = ExtResource("2_umut8")

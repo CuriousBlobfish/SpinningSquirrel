@@ -9,9 +9,8 @@
 [ext_resource type="Texture2D" uid="uid://bkbcby4xhpo8i" path="res://Assets/Textures/Mouse spin .png" id="5_fo5ed"]
 [ext_resource type="PackedScene" uid="uid://dmewtq7mu1uu4" path="res://Scenes/Environment/level_segment_with_stairs.tscn" id="6_0fj1v"]
 [ext_resource type="PackedScene" uid="uid://d2oamrll88oa5" path="res://Scenes/bottle.tscn" id="6_5ukr8"]
+[ext_resource type="PackedScene" uid="uid://c5fehccd84c4p" path="res://Scenes/bottle_spawner.tscn" id="6_c5t2i"]
 [ext_resource type="PackedScene" uid="uid://dgc855hu5fted" path="res://Scenes/Environment/pit.tscn" id="6_ikia7"]
-[ext_resource type="PackedScene" uid="uid://cr83jmpfsjvuf" path="res://Scenes/pigeon.tscn" id="7_o06y3"]
-[ext_resource type="PackedScene" uid="uid://cj5yss8m6tymt" path="res://Scenes/egg.tscn" id="8_k7acu"]
 [ext_resource type="PackedScene" uid="uid://cx0kic6bllha3" path="res://Scenes/Environment/tutorial_level.tscn" id="9_5v1tr"]
 [ext_resource type="Texture2D" uid="uid://cvs2jajt8lle2" path="res://Assets/Textures/SmashInWindow.png" id="9_c5t2i"]
 
@@ -620,6 +619,18 @@ texture = ExtResource("5_fo5ed")
 [node name="Tower" parent="BehindTerrain" unique_id=335532414 instance=ExtResource("5_7yui6")]
 position = Vector2(945, -807)
 
+[node name="BottleSpawner" parent="BehindTerrain/Tower" unique_id=337283080 instance=ExtResource("6_c5t2i")]
+position = Vector2(111, 124)
+
+[node name="BottleSpawner2" parent="BehindTerrain/Tower" unique_id=1808415925 instance=ExtResource("6_c5t2i")]
+position = Vector2(-140, -101)
+
+[node name="BottleSpawner3" parent="BehindTerrain/Tower" unique_id=1706980451 instance=ExtResource("6_c5t2i")]
+position = Vector2(124, -534)
+
+[node name="BottleSpawner4" parent="BehindTerrain/Tower" unique_id=1439472741 instance=ExtResource("6_c5t2i")]
+position = Vector2(-125, -758)
+
 [node name="Powerlines" parent="BehindTerrain" unique_id=45142242 instance=ExtResource("2_ikia7")]
 position = Vector2(1183, -495)
 
@@ -669,14 +680,3 @@ rotation = 2.1135938
 [node name="Bottle6" parent="InFrontOfSquirrel" unique_id=1165783334 instance=ExtResource("6_5ukr8")]
 position = Vector2(915, -369)
 rotation = 1.2409289
-
-[node name="Pigeon" parent="InFrontOfSquirrel" unique_id=1978308311 instance=ExtResource("7_o06y3")]
-position = Vector2(89, -197)
-animation = "sitting"
-
-[node name="Pigeon2" parent="InFrontOfSquirrel" unique_id=1476518771 instance=ExtResource("7_o06y3")]
-position = Vector2(332, -295)
-animation = "flying"
-
-[node name="egg" parent="InFrontOfSquirrel" unique_id=568741126 instance=ExtResource("8_k7acu")]
-position = Vector2(112, -199)
