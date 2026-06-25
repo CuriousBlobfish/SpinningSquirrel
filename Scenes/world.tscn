@@ -12,21 +12,22 @@
 [ext_resource type="PackedScene" uid="uid://cr83jmpfsjvuf" path="res://Scenes/pigeon.tscn" id="7_o06y3"]
 [ext_resource type="PackedScene" uid="uid://cj5yss8m6tymt" path="res://Scenes/egg.tscn" id="8_k7acu"]
 [ext_resource type="PackedScene" uid="uid://cx0kic6bllha3" path="res://Scenes/Environment/tutorial_level.tscn" id="9_5v1tr"]
+[ext_resource type="Texture2D" uid="uid://cvs2jajt8lle2" path="res://Assets/Textures/SmashInWindow.png" id="9_c5t2i"]
 
-[sub_resource type="Gradient" id="Gradient_8j60k"]
+[sub_resource type="Gradient" id="Gradient_e0ngr"]
 colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 1)
 
 [sub_resource type="GradientTexture2D" id="GradientTexture2D_fo5ed"]
-gradient = SubResource("Gradient_8j60k")
+gradient = SubResource("Gradient_e0ngr")
 fill_from = Vector2(1, 0.09565217)
 fill_to = Vector2(1, 1)
 
-[sub_resource type="Gradient" id="Gradient_k7acu"]
+[sub_resource type="Gradient" id="Gradient_kn0ld"]
 offsets = PackedFloat32Array(0.18674698, 0.560241, 0.75301206)
 colors = PackedColorArray(0.53333336, 0.827451, 0.83137256, 0.5882353, 0.9760684, 0.99115133, 0.99135244, 0.47662142, 0, 0, 0, 0.47058824)
 
 [sub_resource type="GradientTexture2D" id="GradientTexture2D_5v1tr"]
-gradient = SubResource("Gradient_k7acu")
+gradient = SubResource("Gradient_kn0ld")
 fill_from = Vector2(1, 1)
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_yp4wr"]
@@ -618,6 +619,11 @@ position = Vector2(2143.0002, 43)
 
 [node name="Pit" parent="Terrain" unique_id=2107817137 instance=ExtResource("6_ikia7")]
 position = Vector2(938.99994, 122.99999)
+
+[node name="WindowSmash" type="Sprite2D" parent="Terrain" unique_id=694846331]
+position = Vector2(-228, -405)
+scale = Vector2(0.35, 0.35)
+texture = ExtResource("9_c5t2i")
 
 [node name="Squirrel" parent="." unique_id=1920125335 node_paths=PackedStringArray("ceiling") instance=ExtResource("1_a02cp")]
 position = Vector2(-136, -432)

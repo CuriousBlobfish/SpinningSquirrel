@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="Spin To Win"
-run/main_scene="uid://dxjm674omostf"
+run/main_scene="uid://bxhqu2jedagi6"
 config/features=PackedStringArray("4.6", "GL Compatibility")
 config/icon="uid://1p65wd0r4mkd"
 

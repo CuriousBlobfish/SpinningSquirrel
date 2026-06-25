@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://nbkw2op58a2u"]
+
+[ext_resource type="Texture2D" uid="uid://ctnlqeye4jxgo" path="res://Assets/Textures/nest.png" id="1_md315"]
+
+[node name="Nest" type="Node2D" unique_id=1878762245]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1911691145]
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("1_md315")
