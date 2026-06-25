@@ -632,7 +632,7 @@ position = Vector2(124, -534)
 position = Vector2(-125, -758)
 
 [node name="Powerlines" parent="BehindTerrain" unique_id=45142242 instance=ExtResource("2_ikia7")]
-position = Vector2(1183, -495)
+position = Vector2(1183, -457)
 
 [node name="Terrain" type="Node2D" parent="." unique_id=352598969]
 
@@ -652,7 +652,7 @@ scale = Vector2(0.35, 0.35)
 texture = ExtResource("9_c5t2i")
 
 [node name="Squirrel" parent="." unique_id=1920125335 node_paths=PackedStringArray("ceiling") instance=ExtResource("1_a02cp")]
-position = Vector2(-136, -432)
+position = Vector2(-139, -416)
 ceiling = NodePath("../BehindTerrain/Cieling")
 
 [node name="InFrontOfSquirrel" type="Node2D" parent="." unique_id=1704049285]
