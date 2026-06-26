@@ -44,6 +44,12 @@ fill_from = Vector2(1, 0.92608696)
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_kn0ld"]
 size = Vector2(273, 169)
 
+[sub_resource type="Gradient" id="Gradient_hgpy0"]
+colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_t2t4p"]
+gradient = SubResource("Gradient_hgpy0")
+
 [node name="World" type="Node2D" unique_id=137419536]
 
 [node name="Background" type="Node2D" parent="." unique_id=1339589280]
@@ -1106,7 +1112,7 @@ texture = ExtResource("2_e0ngr")
 
 [node name="Camera2D" type="Camera2D" parent="BehindTerrain" unique_id=1224822444 node_paths=PackedStringArray("squirrel")]
 position = Vector2(-4, -25)
-zoom = Vector2(5, 5)
+zoom = Vector2(8, 8)
 script = ExtResource("1_go701")
 squirrel = NodePath("../../Squirrel")
 
@@ -1187,6 +1193,11 @@ modulate = Color(0.26657522, 0.2665752, 0.2665752, 1)
 position = Vector2(-228, -405)
 scale = Vector2(0.35, 0.35)
 texture = ExtResource("9_c5t2i")
+
+[node name="Sprite2D" type="Sprite2D" parent="Terrain" unique_id=494361321]
+position = Vector2(-558, -1.9999995)
+scale = Vector2(5.555669, 15.964234)
+texture = SubResource("GradientTexture2D_t2t4p")
 
 [node name="Squirrel" parent="." unique_id=1920125335 node_paths=PackedStringArray("ceiling") instance=ExtResource("1_a02cp")]
 position = Vector2(-139, -416)
