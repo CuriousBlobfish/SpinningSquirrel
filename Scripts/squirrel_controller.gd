@@ -11,14 +11,18 @@ var spawn_location : Vector2
 
 @export var ceiling : Node2D
 
-@onready var body_animated_sprite_2d: AnimatedSprite2D = $BodyAnimatedSprite2D
-@onready var tail_animated_sprite_2d: AnimatedSprite2D = $TailAnimatedSprite2D
+@onready var body_animated_sprite_2d: AnimatedSprite2D = $Sprites/BodyAnimatedSprite2D
+@onready var tail_animated_sprite_2d: AnimatedSprite2D = $Sprites/TailAnimatedSprite2D
 @onready var mouse_spin_input: MouseSpinInput = $"MouseSpinInput"
+@onready var zap_effect: AnimatedSprite2D = $Sprites/ElectrocutionEffect/ZapEffect
+@onready var skeleton_sprite: Sprite2D = $Sprites/ElectrocutionEffect/SkeletonSprite
+@onready var electrocution_effect: Node2D = $Sprites/ElectrocutionEffect
 
 func _ready() -> void:
 	mouse_spin_input.circle_detected.connect(on_circle_drawn)
 	spawn_location = self.global_position
 	Input.mouse_mode = Input.MOUSE_MODE_CONFINED_HIDDEN
+	electrocution_effect.visible = false
 
 func _input(event: InputEvent) -> void:
 	if Input.mouse_mode == Input.MOUSE_MODE_CONFINED_HIDDEN:
@@ -67,19 +71,24 @@ func _physics_process(delta: float) -> void:
 		if direction < 0:
 			body_animated_sprite_2d.flip_h = true
 			tail_animated_sprite_2d.flip_h = true
+			zap_effect.flip_h = true
+			skeleton_sprite.flip_h = true
 		else:
 			body_animated_sprite_2d.flip_h = false
 			tail_animated_sprite_2d.flip_h = false
+			zap_effect.flip_h = false
+			skeleton_sprite.flip_h = false
 	else:
 		velocity.x = 0
 	move_and_slide()
-	
-	for i: int in get_slide_collision_count():
-		var collision : KinematicCollision2D = get_slide_collision(i)
-		var collider : Object = collision.get_collider()
 
-		if collider is Powerlines:
-			kill()
+func electrocute() -> void:
+	body_animated_sprite_2d.visible = false
+	tail_animated_sprite_2d.visible = false
+	electrocution_effect.visible = true
+	self.process_mode = Node.PROCESS_MODE_DISABLED
+	await get_tree().create_timer(2).timeout
+	kill()
 
 func kill() -> void:
 	get_tree().reload_current_scene()

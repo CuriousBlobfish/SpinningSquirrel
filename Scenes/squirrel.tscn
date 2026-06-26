@@ -4,10 +4,27 @@
 [ext_resource type="Script" uid="uid://cb84r0bbtuwgr" path="res://Scripts/squirrel_controller.gd" id="1_liilx"]
 [ext_resource type="SpriteFrames" uid="uid://ckbba0xyved4" path="res://Assets/SpriteFrames/SquirrelTail.tres" id="3_mp62m"]
 [ext_resource type="Script" uid="uid://bmv6p2b4rr8ig" path="res://Scripts/mouse_spin_input.gd" id="4_y0ng0"]
+[ext_resource type="Texture2D" uid="uid://d3nqdkus3w40x" path="res://Assets/Textures/ShockEffect1.png" id="5_ul8tx"]
+[ext_resource type="Texture2D" uid="uid://b5xo2tgrakxc2" path="res://Assets/Textures/ShockEffect2.png" id="6_8fp44"]
+[ext_resource type="Texture2D" uid="uid://dv06rhwcwykh8" path="res://Assets/Textures/ElectrocutedSquirrel.png" id="7_pd7o4"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_f0lvx"]
 radius = 7.0
 height = 26.0
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_6drw7"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("5_ul8tx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_8fp44")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
 
 [node name="Squirrel" type="CharacterBody2D" unique_id=1920125335]
 script = ExtResource("1_liilx")
@@ -16,14 +33,20 @@ script = ExtResource("1_liilx")
 position = Vector2(-4, 6)
 shape = SubResource("CapsuleShape2D_f0lvx")
 
-[node name="BodyAnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=351282501]
+[node name="MouseSpinInput" type="Node" parent="." unique_id=909266955]
+script = ExtResource("4_y0ng0")
+metadata/_custom_type_script = "uid://bmv6p2b4rr8ig"
+
+[node name="Sprites" type="Node2D" parent="." unique_id=1183333041]
+
+[node name="BodyAnimatedSprite2D" type="AnimatedSprite2D" parent="Sprites" unique_id=351282501]
 position = Vector2(-4.7499995, -0.24999999)
 scale = Vector2(0.1, 0.1)
 sprite_frames = ExtResource("1_f0lvx")
 animation = &"flying"
 autoplay = "sitting"
 
-[node name="TailAnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1442161478]
+[node name="TailAnimatedSprite2D" type="AnimatedSprite2D" parent="Sprites" unique_id=1442161478]
 position = Vector2(-4.7499995, 0.45)
 scale = Vector2(0.1, 0.1)
 sprite_frames = ExtResource("3_mp62m")
@@ -31,6 +54,17 @@ autoplay = "default"
 frame_progress = 0.18035914
 speed_scale = 3.0
 
-[node name="MouseSpinInput" type="Node" parent="." unique_id=909266955]
-script = ExtResource("4_y0ng0")
-metadata/_custom_type_script = "uid://bmv6p2b4rr8ig"
+[node name="ElectrocutionEffect" type="Node2D" parent="Sprites" unique_id=1000880670]
+
+[node name="ZapEffect" type="AnimatedSprite2D" parent="Sprites/ElectrocutionEffect" unique_id=1279859258]
+process_mode = 3
+position = Vector2(-14, 1)
+scale = Vector2(0.099999994, 0.099999994)
+sprite_frames = SubResource("SpriteFrames_6drw7")
+autoplay = "default"
+frame_progress = 0.59995437
+
+[node name="SkeletonSprite" type="Sprite2D" parent="Sprites/ElectrocutionEffect" unique_id=772012467]
+position = Vector2(-13, 1.9999999)
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("7_pd7o4")

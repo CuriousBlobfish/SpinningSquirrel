@@ -6,4 +6,4 @@ func _ready() -> void:
 func _on_body_entered(body: Node) -> void:
 	if body is Squirrel:
 		var squirrel : Squirrel = body as Squirrel
-		squirrel.kill()
+		squirrel.electrocute()
