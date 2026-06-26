@@ -13,6 +13,7 @@
 [ext_resource type="PackedScene" uid="uid://dgc855hu5fted" path="res://Scenes/Environment/pit.tscn" id="6_ikia7"]
 [ext_resource type="PackedScene" uid="uid://cx0kic6bllha3" path="res://Scenes/Environment/tutorial_level.tscn" id="9_5v1tr"]
 [ext_resource type="Texture2D" uid="uid://cvs2jajt8lle2" path="res://Assets/Textures/SmashInWindow.png" id="9_c5t2i"]
+[ext_resource type="Texture2D" uid="uid://bduk1j3udm5ql" path="res://Assets/Textures/Environments/Tar2.png" id="10_1cojt"]
 [ext_resource type="PackedScene" uid="uid://bhep0p8akiui1" path="res://Scenes/powerlines_2.tscn" id="10_axeuq"]
 [ext_resource type="PackedScene" uid="uid://q606u4yn6dwj" path="res://Scenes/level_2_terrain.tscn" id="14_0pcbe"]
 [ext_resource type="Script" uid="uid://b87vc052rnvls" path="res://Scripts/killbox.gd" id="14_e0ngr"]
@@ -48,6 +49,20 @@ fill_from = Vector2(1, 0.92608696)
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_kn0ld"]
 size = Vector2(273, 169)
 
+[sub_resource type="SpriteFrames" id="SpriteFrames_yq1aw"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("15_kn0ld")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_1cojt")
+}],
+"loop": true,
+"name": &"default",
+"speed": 2.0
+}]
+
 [sub_resource type="Gradient" id="Gradient_hgpy0"]
 colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 1)
 
@@ -58,7 +73,7 @@ gradient = SubResource("Gradient_hgpy0")
 size = Vector2(473, 954.5)
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_t2t4p"]
-radius = 79.54
+radius = 99.42
 
 [node name="World" type="Node2D" unique_id=137419536]
 
@@ -1514,10 +1529,10 @@ modulate = Color(0.84705883, 0.84705883, 0.84705883, 1)
 position = Vector2(945, -807)
 
 [node name="BottleSpawner" parent="BehindTerrain/TowerCollection/Tower" unique_id=337283080 instance=ExtResource("6_c5t2i")]
-position = Vector2(111, 124)
+position = Vector2(128, -541)
 
 [node name="BottleSpawner2" parent="BehindTerrain/TowerCollection/Tower" unique_id=1808415925 instance=ExtResource("6_c5t2i")]
-position = Vector2(-140, -101)
+position = Vector2(-126, -760)
 
 [node name="Powerlines" parent="BehindTerrain" unique_id=45142242 instance=ExtResource("2_ikia7")]
 modulate = Color(0.84705883, 0.84705883, 0.84705883, 1)
@@ -1530,10 +1545,12 @@ script = ExtResource("14_e0ngr")
 position = Vector2(1060.5, -223.5)
 shape = SubResource("RectangleShape2D_kn0ld")
 
-[node name="Sprite2D" type="Sprite2D" parent="BehindTerrain/KillBox" unique_id=48053925]
-position = Vector2(1060, -231)
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="BehindTerrain/KillBox" unique_id=1200624133]
+position = Vector2(1060, -230)
 scale = Vector2(0.35, 0.35)
-texture = ExtResource("15_kn0ld")
+sprite_frames = SubResource("SpriteFrames_yq1aw")
+autoplay = "default"
+frame_progress = 0.4802681
 
 [node name="Box2" type="Sprite2D" parent="BehindTerrain" unique_id=1325586831]
 modulate = Color(0.5370113, 0.5370113, 0.5370113, 1)
@@ -1675,7 +1692,7 @@ rotation = 1.2409289
 permanent_fragments = true
 
 [node name="goal" type="Node2D" parent="InFrontOfSquirrel" unique_id=881771691]
-position = Vector2(6609, -1869)
+position = Vector2(6272, -1868)
 
 [node name="Nest" parent="InFrontOfSquirrel/goal" unique_id=1878762245 instance=ExtResource("16_t2t4p")]
 
