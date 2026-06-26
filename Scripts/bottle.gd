@@ -1,8 +1,9 @@
 class_name Bottle extends RigidBody2D
 
-@onready var broken_bottle_bottom: RigidBody2D = $BrokenBottleBottom
-@onready var broken_bottle_top: RigidBody2D = $BrokenBottleTop
+@onready var broken_bottle_bottom: BottleFragment = $BrokenBottleBottom
+@onready var broken_bottle_top: BottleFragment = $BrokenBottleTop
 
+@export var permanent_fragments : bool
 
 func _ready() -> void:
 	contact_monitor = true
@@ -12,6 +13,8 @@ func _ready() -> void:
 	broken_bottle_top.process_mode = Node.PROCESS_MODE_DISABLED
 	broken_bottle_bottom.visible = false
 	broken_bottle_top.visible = false
+	broken_bottle_bottom.permanent_fragments = permanent_fragments
+	broken_bottle_top.permanent_fragments = permanent_fragments
 
 func _on_body_entered(body: Node) -> void:
 	var root: Node = get_tree().get_root()

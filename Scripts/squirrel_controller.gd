@@ -82,4 +82,5 @@ func _physics_process(delta: float) -> void:
 			kill()
 
 func kill() -> void:
-	self.global_position = spawn_location
+	get_tree().reload_current_scene()
+	
