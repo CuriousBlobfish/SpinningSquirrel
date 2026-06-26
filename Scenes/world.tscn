@@ -13,6 +13,8 @@
 [ext_resource type="PackedScene" uid="uid://dgc855hu5fted" path="res://Scenes/Environment/pit.tscn" id="6_ikia7"]
 [ext_resource type="PackedScene" uid="uid://cx0kic6bllha3" path="res://Scenes/Environment/tutorial_level.tscn" id="9_5v1tr"]
 [ext_resource type="Texture2D" uid="uid://cvs2jajt8lle2" path="res://Assets/Textures/SmashInWindow.png" id="9_c5t2i"]
+[ext_resource type="Script" uid="uid://b87vc052rnvls" path="res://Scripts/killbox.gd" id="14_e0ngr"]
+[ext_resource type="Texture2D" uid="uid://dy0foa5y0ybpp" path="res://Assets/Textures/Environments/Tar.png" id="15_kn0ld"]
 
 [sub_resource type="Gradient" id="Gradient_e0ngr"]
 colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 1)
@@ -38,6 +40,9 @@ normal = Vector2(0, 1)
 [sub_resource type="GradientTexture2D" id="GradientTexture2D_k7acu"]
 gradient = SubResource("Gradient_o06y3")
 fill_from = Vector2(1, 0.92608696)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_kn0ld"]
+size = Vector2(273, 169)
 
 [node name="World" type="Node2D" unique_id=137419536]
 
@@ -1157,6 +1162,18 @@ position = Vector2(-125, -758)
 
 [node name="Powerlines" parent="BehindTerrain" unique_id=45142242 instance=ExtResource("2_ikia7")]
 position = Vector2(1183, -457)
+
+[node name="KillBox" type="Area2D" parent="BehindTerrain" unique_id=2112470692]
+script = ExtResource("14_e0ngr")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="BehindTerrain/KillBox" unique_id=2057724060]
+position = Vector2(1060.5, -223.5)
+shape = SubResource("RectangleShape2D_kn0ld")
+
+[node name="Sprite2D" type="Sprite2D" parent="BehindTerrain/KillBox" unique_id=48053925]
+position = Vector2(1060, -231)
+scale = Vector2(0.35, 0.35)
+texture = ExtResource("15_kn0ld")
 
 [node name="Terrain" type="Node2D" parent="." unique_id=352598969]
 
