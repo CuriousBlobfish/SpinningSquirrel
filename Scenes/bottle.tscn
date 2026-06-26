@@ -2,6 +2,8 @@
 
 [ext_resource type="Script" uid="uid://bvtiao4ufmfcg" path="res://Scripts/bottle.gd" id="1_6a73h"]
 [ext_resource type="Texture2D" uid="uid://wqijue6q58vw" path="res://Assets/Textures/Bottle.png" id="1_35es5"]
+[ext_resource type="PackedScene" uid="uid://cr3v6yngd0agi" path="res://Scenes/broken_bottle_bottom.tscn" id="2_hcbne"]
+[ext_resource type="PackedScene" uid="uid://2ev6h4i77elm" path="res://Scenes/broken_bottle_top.tscn" id="3_n4j8r"]
 
 [sub_resource type="ConvexPolygonShape2D" id="ConvexPolygonShape2D_6a73h"]
 points = PackedVector2Array(2.5, -5.048, 3.9832885, -1.0646187, 3.973, 9.7, -3.213, 9.5, -3.3, -0.295, -1.5494282, -4.857908, -0.47499752, -11.170244, 2.3, -11.2)
@@ -16,3 +18,9 @@ texture = ExtResource("1_35es5")
 [node name="CollisionShape2D2" type="CollisionShape2D" parent="." unique_id=363080620]
 rotation = 0.5061455
 shape = SubResource("ConvexPolygonShape2D_6a73h")
+
+[node name="BrokenBottleBottom" parent="." unique_id=2000538621 instance=ExtResource("2_hcbne")]
+visible = false
+
+[node name="BrokenBottleTop" parent="." unique_id=1682359951 instance=ExtResource("3_n4j8r")]
+visible = false

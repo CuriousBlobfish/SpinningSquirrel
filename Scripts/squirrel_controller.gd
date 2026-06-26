@@ -18,7 +18,17 @@ var spawn_location : Vector2
 func _ready() -> void:
 	mouse_spin_input.circle_detected.connect(on_circle_drawn)
 	spawn_location = self.global_position
-	
+	Input.mouse_mode = Input.MOUSE_MODE_CONFINED_HIDDEN
+
+func _input(event: InputEvent) -> void:
+	if Input.mouse_mode == Input.MOUSE_MODE_CONFINED_HIDDEN:
+		if event.is_action_pressed("ui_cancel"):
+			Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
+	if event is InputEventMouseButton:
+		var inputMouseButtonEvent : InputEventMouseButton = event as InputEventMouseButton
+		if inputMouseButtonEvent.button_index == MOUSE_BUTTON_LEFT and Input.mouse_mode == Input.MOUSE_MODE_VISIBLE:
+			Input.mouse_mode = Input.MOUSE_MODE_CONFINED_HIDDEN
+
 func on_circle_drawn(circle_score: float, average_speed: float) -> void:
 	var below_cieling : bool = self.global_position.y > ceiling.global_position.y
 	if below_cieling:
@@ -51,7 +61,6 @@ func _physics_process(delta: float) -> void:
 		rotation_speed = 1
 
 	# Get the input direction and handle the movement/deceleration.
-	# As good practice, you should replace UI actions with custom gameplay actions.
 	var direction : float = Input.get_axis("left", "right")
 	if direction and not is_on_floor():
 		velocity.x = direction * SPEED
@@ -74,4 +83,3 @@ func _physics_process(delta: float) -> void:
 
 func kill() -> void:
 	self.global_position = spawn_location
-	print("dead")
