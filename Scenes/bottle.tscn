@@ -20,7 +20,7 @@ rotation = 0.5061455
 shape = SubResource("ConvexPolygonShape2D_6a73h")
 
 [node name="BrokenBottleBottom" parent="." unique_id=2000538621 instance=ExtResource("2_hcbne")]
-visible = false
+position = Vector2(-1, 1)
 
 [node name="BrokenBottleTop" parent="." unique_id=1682359951 instance=ExtResource("3_n4j8r")]
-visible = false
+position = Vector2(1, -1)

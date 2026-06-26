@@ -2,6 +2,11 @@
 
 [ext_resource type="Texture2D" uid="uid://v24py1vwrbou" path="res://Assets/Textures/BrokenBottleBottom.png" id="1_mrknh"]
 [ext_resource type="Script" uid="uid://bhdbqrwjhuaq0" path="res://Scripts/broken_bottle_fragment.gd" id="1_yowr0"]
+[ext_resource type="Script" uid="uid://b87vc052rnvls" path="res://Scripts/killbox.gd" id="3_l2o36"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_l2o36"]
+radius = 4.958562
+height = 11.658037
 
 [node name="BrokenBottleBottom" type="RigidBody2D" unique_id=2000538621]
 script = ExtResource("1_yowr0")
@@ -13,3 +18,11 @@ texture = ExtResource("1_mrknh")
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=1090090334]
 scale = Vector2(0.1, 0.1)
 polygon = PackedVector2Array(-30.400002, 4.800003, -45, 11, -73, 61, -69, 71, -28, 99, -10, 100, 19.300003, 53.5, 22, 38.5, 22, 22, 7, 32, 3, 27, -11, 34, -13, 11, -29, 20)
+
+[node name="KillBox" type="Area2D" parent="." unique_id=906020630]
+script = ExtResource("3_l2o36")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="KillBox" unique_id=2051854608]
+position = Vector2(-2.3, 4.6)
+rotation = 0.5146662
+shape = SubResource("CapsuleShape2D_l2o36")

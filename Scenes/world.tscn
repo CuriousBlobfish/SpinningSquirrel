@@ -1146,6 +1146,7 @@ scale = Vector2(7, 1.6)
 texture = ExtResource("2_e0ngr")
 
 [node name="Tower" parent="BehindTerrain/TowerCollection" unique_id=335532414 instance=ExtResource("5_7yui6")]
+modulate = Color(0.84705883, 0.84705883, 0.84705883, 1)
 position = Vector2(945, -807)
 
 [node name="BottleSpawner" parent="BehindTerrain/TowerCollection/Tower" unique_id=337283080 instance=ExtResource("6_c5t2i")]
@@ -1154,13 +1155,8 @@ position = Vector2(111, 124)
 [node name="BottleSpawner2" parent="BehindTerrain/TowerCollection/Tower" unique_id=1808415925 instance=ExtResource("6_c5t2i")]
 position = Vector2(-140, -101)
 
-[node name="BottleSpawner3" parent="BehindTerrain/TowerCollection/Tower" unique_id=1706980451 instance=ExtResource("6_c5t2i")]
-position = Vector2(124, -534)
-
-[node name="BottleSpawner4" parent="BehindTerrain/TowerCollection/Tower" unique_id=1439472741 instance=ExtResource("6_c5t2i")]
-position = Vector2(-125, -758)
-
 [node name="Powerlines" parent="BehindTerrain" unique_id=45142242 instance=ExtResource("2_ikia7")]
+modulate = Color(0.84705883, 0.84705883, 0.84705883, 1)
 position = Vector2(1183, -457)
 
 [node name="KillBox" type="Area2D" parent="BehindTerrain" unique_id=2112470692]
