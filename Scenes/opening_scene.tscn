@@ -604,6 +604,7 @@ position = Vector2(1678.0001, 1118.0001)
 scale = Vector2(15, 15)
 
 [node name="Scene2" type="Node2D" parent="." unique_id=426325312]
+visible = false
 position = Vector2(-1106, 410)
 
 [node name="Nest" parent="Scene2" unique_id=674455302 instance=ExtResource("1_8o1xi")]
@@ -628,6 +629,7 @@ position = Vector2(1804, 1384.0001)
 scale = Vector2(-20, 20)
 
 [node name="Scene3" type="Node2D" parent="." unique_id=1838904739]
+visible = false
 position = Vector2(-1106, 410)
 
 [node name="Nest" parent="Scene3" unique_id=807170903 instance=ExtResource("1_8o1xi")]

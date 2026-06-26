@@ -20,6 +20,8 @@
 [ext_resource type="Texture2D" uid="uid://dy0foa5y0ybpp" path="res://Assets/Textures/Environments/Tar.png" id="15_kn0ld"]
 [ext_resource type="PackedScene" uid="uid://nbkw2op58a2u" path="res://Scenes/nest.tscn" id="16_t2t4p"]
 [ext_resource type="PackedScene" uid="uid://cr83jmpfsjvuf" path="res://Scenes/pigeon.tscn" id="17_0pcbe"]
+[ext_resource type="Script" uid="uid://busv2tg33o4jk" path="res://Scripts/winbox.gd" id="21_yq1aw"]
+[ext_resource type="PackedScene" uid="uid://cuy4epg2wkjys" path="res://Scenes/closing_scene.tscn" id="22_pyn1s"]
 
 [sub_resource type="Gradient" id="Gradient_e0ngr"]
 colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 1)
@@ -1550,7 +1552,7 @@ position = Vector2(1060, -230)
 scale = Vector2(0.35, 0.35)
 sprite_frames = SubResource("SpriteFrames_yq1aw")
 autoplay = "default"
-frame_progress = 0.4802681
+frame_progress = 0.56763536
 
 [node name="Box2" type="Sprite2D" parent="BehindTerrain" unique_id=1325586831]
 modulate = Color(0.5370113, 0.5370113, 0.5370113, 1)
@@ -1710,7 +1712,9 @@ position = Vector2(3, 0)
 scale = Vector2(0.6, 0.6)
 animation = "sitting"
 
-[node name="Area2D" type="Area2D" parent="InFrontOfSquirrel/goal" unique_id=938026090]
+[node name="Winbox" type="Area2D" parent="InFrontOfSquirrel/goal" unique_id=938026090]
+script = ExtResource("21_yq1aw")
+closing_scene = ExtResource("22_pyn1s")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="InFrontOfSquirrel/goal/Area2D" unique_id=171129036]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="InFrontOfSquirrel/goal/Winbox" unique_id=171129036]
 shape = SubResource("CircleShape2D_t2t4p")
