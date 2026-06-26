@@ -15,6 +15,8 @@
 [ext_resource type="Texture2D" uid="uid://cvs2jajt8lle2" path="res://Assets/Textures/SmashInWindow.png" id="9_c5t2i"]
 [ext_resource type="Script" uid="uid://b87vc052rnvls" path="res://Scripts/killbox.gd" id="14_e0ngr"]
 [ext_resource type="Texture2D" uid="uid://dy0foa5y0ybpp" path="res://Assets/Textures/Environments/Tar.png" id="15_kn0ld"]
+[ext_resource type="PackedScene" uid="uid://nbkw2op58a2u" path="res://Scenes/nest.tscn" id="16_t2t4p"]
+[ext_resource type="PackedScene" uid="uid://cr83jmpfsjvuf" path="res://Scenes/pigeon.tscn" id="17_0pcbe"]
 
 [sub_resource type="Gradient" id="Gradient_e0ngr"]
 colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 1)
@@ -49,6 +51,9 @@ colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 1)
 
 [sub_resource type="GradientTexture2D" id="GradientTexture2D_t2t4p"]
 gradient = SubResource("Gradient_hgpy0")
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_t2t4p"]
+radius = 79.54
 
 [node name="World" type="Node2D" unique_id=137419536]
 
@@ -1205,87 +1210,113 @@ ceiling = NodePath("../BehindTerrain/Cieling")
 
 [node name="InFrontOfSquirrel" type="Node2D" parent="." unique_id=1704049285]
 
-[node name="Bottle" parent="InFrontOfSquirrel" unique_id=1190796058 instance=ExtResource("6_5ukr8")]
+[node name="bottles" type="Node2D" parent="InFrontOfSquirrel" unique_id=1379525911]
+
+[node name="Bottle" parent="InFrontOfSquirrel/bottles" unique_id=1190796058 instance=ExtResource("6_5ukr8")]
 position = Vector2(1400, -324)
 permanent_fragments = true
 
-[node name="Bottle2" parent="InFrontOfSquirrel" unique_id=1592493626 instance=ExtResource("6_5ukr8")]
+[node name="Bottle2" parent="InFrontOfSquirrel/bottles" unique_id=1592493626 instance=ExtResource("6_5ukr8")]
 position = Vector2(1539.9999, -309)
 rotation = 0.43458685
 permanent_fragments = true
 
-[node name="Bottle7" parent="InFrontOfSquirrel" unique_id=824181102 instance=ExtResource("6_5ukr8")]
+[node name="Bottle7" parent="InFrontOfSquirrel/bottles" unique_id=824181102 instance=ExtResource("6_5ukr8")]
 position = Vector2(1598, -353.99994)
 rotation = 0.43458685
 permanent_fragments = true
 
-[node name="Bottle8" parent="InFrontOfSquirrel" unique_id=384488929 instance=ExtResource("6_5ukr8")]
+[node name="Bottle8" parent="InFrontOfSquirrel/bottles" unique_id=384488929 instance=ExtResource("6_5ukr8")]
 position = Vector2(1646, -290)
 rotation = 0.43458685
 permanent_fragments = true
 
-[node name="Bottle9" parent="InFrontOfSquirrel" unique_id=693213160 instance=ExtResource("6_5ukr8")]
+[node name="Bottle9" parent="InFrontOfSquirrel/bottles" unique_id=693213160 instance=ExtResource("6_5ukr8")]
 position = Vector2(1696, -364.99994)
 rotation = 0.43458685
 permanent_fragments = true
 
-[node name="Bottle10" parent="InFrontOfSquirrel" unique_id=1499019405 instance=ExtResource("6_5ukr8")]
+[node name="Bottle10" parent="InFrontOfSquirrel/bottles" unique_id=1499019405 instance=ExtResource("6_5ukr8")]
 position = Vector2(1741.9999, -307)
 rotation = 0.43458685
 permanent_fragments = true
 
-[node name="Bottle11" parent="InFrontOfSquirrel" unique_id=1952095118 instance=ExtResource("6_5ukr8")]
+[node name="Bottle11" parent="InFrontOfSquirrel/bottles" unique_id=1952095118 instance=ExtResource("6_5ukr8")]
 position = Vector2(1816, -339.99994)
 rotation = 0.43458685
 permanent_fragments = true
 
-[node name="Bottle12" parent="InFrontOfSquirrel" unique_id=1292703648 instance=ExtResource("6_5ukr8")]
+[node name="Bottle12" parent="InFrontOfSquirrel/bottles" unique_id=1292703648 instance=ExtResource("6_5ukr8")]
 position = Vector2(1858, -272.99988)
 rotation = 0.43458685
 permanent_fragments = true
 
-[node name="Bottle13" parent="InFrontOfSquirrel" unique_id=1849502737 instance=ExtResource("6_5ukr8")]
+[node name="Bottle13" parent="InFrontOfSquirrel/bottles" unique_id=1849502737 instance=ExtResource("6_5ukr8")]
 position = Vector2(1736, -234.99994)
 rotation = 0.43458685
 permanent_fragments = true
 
-[node name="Bottle14" parent="InFrontOfSquirrel" unique_id=1283800762 instance=ExtResource("6_5ukr8")]
+[node name="Bottle14" parent="InFrontOfSquirrel/bottles" unique_id=1283800762 instance=ExtResource("6_5ukr8")]
 position = Vector2(1617.9999, -219)
 rotation = 0.43458685
 permanent_fragments = true
 
-[node name="Bottle15" parent="InFrontOfSquirrel" unique_id=998601522 instance=ExtResource("6_5ukr8")]
+[node name="Bottle15" parent="InFrontOfSquirrel/bottles" unique_id=998601522 instance=ExtResource("6_5ukr8")]
 position = Vector2(1681, -223)
 rotation = 0.43458685
 permanent_fragments = true
 
-[node name="Bottle16" parent="InFrontOfSquirrel" unique_id=1218421368 instance=ExtResource("6_5ukr8")]
+[node name="Bottle16" parent="InFrontOfSquirrel/bottles" unique_id=1218421368 instance=ExtResource("6_5ukr8")]
 position = Vector2(1356, -369)
 rotation = 0.43458685
 permanent_fragments = true
 
-[node name="Bottle17" parent="InFrontOfSquirrel" unique_id=585193168 instance=ExtResource("6_5ukr8")]
+[node name="Bottle17" parent="InFrontOfSquirrel/bottles" unique_id=585193168 instance=ExtResource("6_5ukr8")]
 position = Vector2(1882, -329.99997)
 rotation = 0.43458685
 permanent_fragments = true
 
-[node name="Bottle3" parent="InFrontOfSquirrel" unique_id=674555379 instance=ExtResource("6_5ukr8")]
+[node name="Bottle3" parent="InFrontOfSquirrel/bottles" unique_id=674555379 instance=ExtResource("6_5ukr8")]
 position = Vector2(1526.9999, -367)
 rotation = -2.9251719
 permanent_fragments = true
 
-[node name="Bottle4" parent="InFrontOfSquirrel" unique_id=1699139564 instance=ExtResource("6_5ukr8")]
+[node name="Bottle4" parent="InFrontOfSquirrel/bottles" unique_id=1699139564 instance=ExtResource("6_5ukr8")]
 position = Vector2(1427, -383.0001)
 rotation = 2.7680922
-scale = Vector2(0.9999999, 0.9999999)
+scale = Vector2(0.9999998, 0.9999998)
 permanent_fragments = true
 
-[node name="Bottle5" parent="InFrontOfSquirrel" unique_id=1696337409 instance=ExtResource("6_5ukr8")]
+[node name="Bottle5" parent="InFrontOfSquirrel/bottles" unique_id=1696337409 instance=ExtResource("6_5ukr8")]
 position = Vector2(1484.9999, -386)
 rotation = 2.1135938
 permanent_fragments = true
 
-[node name="Bottle6" parent="InFrontOfSquirrel" unique_id=1165783334 instance=ExtResource("6_5ukr8")]
+[node name="Bottle6" parent="InFrontOfSquirrel/bottles" unique_id=1165783334 instance=ExtResource("6_5ukr8")]
 position = Vector2(1462.9999, -359)
 rotation = 1.2409289
 permanent_fragments = true
+
+[node name="goal" type="Node2D" parent="InFrontOfSquirrel" unique_id=881771691]
+position = Vector2(3122, -521)
+
+[node name="Nest" parent="InFrontOfSquirrel/goal" unique_id=1878762245 instance=ExtResource("16_t2t4p")]
+
+[node name="Pigeon" parent="InFrontOfSquirrel/goal" unique_id=1978308311 instance=ExtResource("17_0pcbe")]
+position = Vector2(14, -19)
+animation = "sitting"
+
+[node name="Pigeon2" parent="InFrontOfSquirrel/goal" unique_id=1624335127 instance=ExtResource("17_0pcbe")]
+position = Vector2(-19, -10)
+scale = Vector2(-0.6, 0.6)
+animation = "sitting"
+
+[node name="Pigeon3" parent="InFrontOfSquirrel/goal" unique_id=1082969016 instance=ExtResource("17_0pcbe")]
+position = Vector2(3, 0)
+scale = Vector2(0.6, 0.6)
+animation = "sitting"
+
+[node name="Area2D" type="Area2D" parent="InFrontOfSquirrel/goal" unique_id=938026090]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="InFrontOfSquirrel/goal/Area2D" unique_id=171129036]
+shape = SubResource("CircleShape2D_t2t4p")
