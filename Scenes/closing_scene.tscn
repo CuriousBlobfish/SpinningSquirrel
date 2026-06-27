@@ -3,6 +3,7 @@
 [ext_resource type="Texture2D" uid="uid://blf2kmnuroobp" path="res://Assets/Textures/polkadotBackground.png" id="1_k0cf4"]
 [ext_resource type="SpriteFrames" uid="uid://cyprq3aq2c23g" path="res://Assets/SpriteFrames/SquirrelBody.tres" id="2_33s2n"]
 [ext_resource type="SpriteFrames" uid="uid://ckbba0xyved4" path="res://Assets/SpriteFrames/SquirrelTail.tres" id="3_ckcxm"]
+[ext_resource type="Script" uid="uid://c8i0rcopsnt5n" path="res://Scripts/metagame_script.gd" id="4_33s2n"]
 
 [sub_resource type="Gradient" id="Gradient_8j60k"]
 colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 1)
@@ -558,7 +559,7 @@ scale = Vector2(2, 2)
 sprite_frames = ExtResource("2_33s2n")
 animation = &"flying"
 autoplay = "flying"
-frame_progress = 0.292511
+frame_progress = 0.34563476
 
 [node name="TailAnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=459550193]
 position = Vector2(1921.1669, 1504.9758)
@@ -566,7 +567,7 @@ rotation = 0.08065665
 scale = Vector2(2, 2)
 sprite_frames = ExtResource("3_ckcxm")
 autoplay = "default"
-frame_progress = 0.09967939
+frame_progress = 0.25922593
 speed_scale = 3.0
 
 [node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=927778826]
@@ -582,3 +583,7 @@ Thanks for playing"
 fit_content = true
 autowrap_mode = 0
 horizontal_alignment = 1
+
+[node name="MetagameSetter" type="Node" parent="." unique_id=1156656970]
+script = ExtResource("4_33s2n")
+metadata/_custom_type_script = "uid://c8i0rcopsnt5n"
