@@ -39,15 +39,6 @@ colors = PackedColorArray(0.53333336, 0.827451, 0.83137256, 0.5882353, 0.9760684
 gradient = SubResource("Gradient_kn0ld")
 fill_from = Vector2(1, 1)
 
-[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_yp4wr"]
-normal = Vector2(0, 1)
-
-[sub_resource type="Gradient" id="Gradient_o06y3"]
-
-[sub_resource type="GradientTexture2D" id="GradientTexture2D_k7acu"]
-gradient = SubResource("Gradient_o06y3")
-fill_from = Vector2(1, 0.92608696)
-
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_kn0ld"]
 size = Vector2(273, 169)
 
@@ -1501,16 +1492,6 @@ uv = PackedVector2Array(-279, -48, 234, -48, 235.0857, 127.97873, -283.98175, 12
 process_mode = 4
 position = Vector2(5670, -1792)
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="BehindTerrain/Cieling" unique_id=239644668]
-position = Vector2(84, 77)
-shape = SubResource("WorldBoundaryShape2D_yp4wr")
-
-[node name="GroundSprite" type="Sprite2D" parent="BehindTerrain/Cieling" unique_id=14686306]
-visible = false
-position = Vector2(723.00006, -94.000015)
-scale = Vector2(61.9775, 5.3281245)
-texture = SubResource("GradientTexture2D_k7acu")
-
 [node name="MouseSpinTutorial" type="Sprite2D" parent="BehindTerrain" unique_id=1821303388]
 position = Vector2(-123, -136)
 scale = Vector2(0.1, 0.1)
@@ -1562,7 +1543,7 @@ scale = Vector2(7, 1.6)
 texture = ExtResource("2_e0ngr")
 
 [node name="Powerlines2" parent="BehindTerrain" unique_id=1272121953 instance=ExtResource("10_axeuq")]
-position = Vector2(5338, -774)
+position = Vector2(5338, -779)
 
 [node name="Terrain" type="Node2D" parent="." unique_id=352598969]
 
@@ -1713,6 +1694,7 @@ scale = Vector2(0.6, 0.6)
 animation = "sitting"
 
 [node name="Winbox" type="Area2D" parent="InFrontOfSquirrel/goal" unique_id=938026090]
+position = Vector2(0, -14)
 script = ExtResource("21_yq1aw")
 closing_scene = ExtResource("22_pyn1s")
 

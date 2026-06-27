@@ -2,9 +2,9 @@
 
 [ext_resource type="Texture2D" uid="uid://cof44ntqu6kat" path="res://Assets/Textures/Environments/Level2Terrian.png" id="1_dw40r"]
 
-[node name="Level2Terrain" type="StaticBody2D" unique_id=45142242]
+[node name="Level2Terrain" type="Node2D" unique_id=1869202350]
 scale = Vector2(0.7, 0.7)
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1136312672]
-scale = Vector2(0.5, 0.5)
+scale = Vector2(1.2, 1.2)
 texture = ExtResource("1_dw40r")
