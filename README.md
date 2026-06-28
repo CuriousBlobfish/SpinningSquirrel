@@ -1,1 +1,1 @@
-# spin-to-win
+# Spinning Squirrel
